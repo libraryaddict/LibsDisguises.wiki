@@ -1,1 +1,1 @@
-https://www.spigotmc.org/wiki/lib-s-disguises/
+Please visit [https://www.spigotmc.org/wiki/lib-s-disguises/](https://www.spigotmc.org/wiki/lib-s-disguises/)
